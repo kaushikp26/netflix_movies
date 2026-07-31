@@ -1,0 +1,13 @@
+
+# Experimentation folder
+catboost_info/
+
+
+# Database files
+*.db
+
+
+# Ignoring pipelines [temporary]
+\preprocess
+\train_pipeline
+
